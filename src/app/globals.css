@@ -3,11 +3,20 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary: #0F4C5C;
+  /* Deep Teal */
+  --secondary: #E36414;
+  /* Burnt Orange */
+  --accent: #FB8B24;
+  /* Golden Orange */
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
@@ -16,7 +25,15 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --primary: #146B80;
+    --secondary: #FB8B24;
   }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
 }
 
 body {
